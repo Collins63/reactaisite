@@ -156,7 +156,7 @@ export const roadmap = [
   },
   {
     id: "3",  
-    title: "DevRelay Integration",
+    title: "DevRelay AI Integration",
     text: "Integrate DevRelay into our workflow to streamline development processes and improve collaboration.",
     date: "December 2026",
     status: "progress",
