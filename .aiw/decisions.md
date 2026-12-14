@@ -17,3 +17,9 @@ Newest last. Written by AI agents and people through the aiw tools.
 - **Why:** Static Vite build needs no Node at runtime; app uses BrowserRouter so deep links need index.html fallback; most hosts inject $PORT.
 - **Alternatives considered:** Serve with `vite preview` or `serve` in a Node image (heavier, not meant for production)
 - **By:** claude-code, 2026-12-14
+
+## Use nginxinc/nginx-unprivileged:1.27-alpine as the runtime image
+
+- **Why:** Runs as non-root UID 101, needed by platforms that block root containers; $PORT must stay above 1024
+- **Alternatives considered:** Official nginx image with manual USER/permission changes
+- **By:** claude-code, 2026-12-14

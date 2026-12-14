@@ -10,7 +10,9 @@ COPY . .
 RUN npm run build
 
 # ---- Runtime stage: serve the static files with nginx ----
-FROM nginx:1.27-alpine
+# Unprivileged variant runs as the non-root "nginx" user (UID 101), so the
+# listen port must be above 1024.
+FROM nginxinc/nginx-unprivileged:1.27-alpine
 
 # Many platforms (Render, Railway, Cloud Run, Fly...) tell the container which
 # port to listen on via $PORT. The nginx image substitutes env vars into
