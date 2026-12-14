@@ -44,3 +44,4 @@
 {"at":"2026-12-04T08:25:02.838Z","agent":"auto","kind":"auto","summary":"Commit c2e0807: test commit","sha":"c2e0807","branch":"main"}
 {"at":"2026-12-04T08:39:41.467Z","agent":"auto","kind":"auto","summary":"Edit burst - 1 file changed, 1 insertion(+) - open: src/components/Experience.jsx, src/components/WebPlatforms.jsx, src/constants/index.js, src/components/Roadmap.jsx","sha":"c2e0807","branch":"main"}
 {"at":"2026-12-14T13:27:02.678Z","agent":"claude-code","kind":"agent","summary":"Added Dockerfile (node build + nginx), nginx.conf.template with SPA fallback and $PORT, .dockerignore; image builds and serves correctly","sha":"c2e0807","branch":"main","tests":"docker build OK; /, deep link, assets and PORT override return 200"}
+{"at":"2026-12-14T13:28:51.868Z","agent":"auto","kind":"auto","summary":"Commit 6631ff5: docker file added","sha":"6631ff5","branch":"main"}

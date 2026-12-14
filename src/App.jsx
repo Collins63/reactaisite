@@ -20,7 +20,7 @@ import WebPlatforms from './components/WebPlatforms'
 import Services from './components/Services'
 import { AnimatedTestimonialsDemo } from './components/Testimonials'
 
-
+//test comment
 const Home = () => {
   return (
     <>
