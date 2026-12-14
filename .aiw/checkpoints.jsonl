@@ -48,3 +48,4 @@
 {"at":"2026-12-14T13:32:56.511Z","agent":"auto","kind":"auto","summary":"Commit 0ba5ef7: test comment","sha":"0ba5ef7","branch":"main"}
 {"at":"2026-12-14T13:47:58.466Z","agent":"auto","kind":"auto","summary":"Edit burst - 1 file changed, 1 insertion(+) - open: src/components/Experience.jsx, src/components/WebPlatforms.jsx, src/constants/index.js, src/App.jsx, Dockerfile (+1)","sha":"0ba5ef7","branch":"main"}
 {"at":"2026-12-14T13:49:13.674Z","agent":"claude-code","kind":"agent","summary":"Switched Docker runtime to nginxinc/nginx-unprivileged; verified it runs as UID 101 and serves correctly","sha":"0ba5ef7","branch":"main","tests":"docker build OK; /, deep link, asset, PORT=9000 all 200"}
+{"at":"2026-12-14T13:49:37.128Z","agent":"auto","kind":"auto","summary":"Commit a2600aa: nginx chnage","sha":"a2600aa","branch":"main"}
