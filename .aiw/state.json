@@ -1,34 +1,30 @@
 {
   "schema": "aiw/1",
   "task": {
-    "id": "t-mv7w10z0",
-    "goal": "Make the floating mobile dock fit comfortably on small screens",
+    "id": "t-mxnb2aw9",
+    "goal": "Add a Dockerfile so the portfolio can be deployed on Docker-based platforms",
     "status": "done",
     "steps": [
       {
         "id": "s1",
-        "title": "Review the mobile dock layout and width constraints in the design component",
+        "title": "Write multi-stage Dockerfile, nginx config and .dockerignore",
         "status": "done"
       },
       {
         "id": "s2",
-        "title": "Adjust the mobile dock sizing, overflow handling, and tap target sizes for phone screens",
-        "status": "done"
-      },
-      {
-        "id": "s3",
-        "title": "Build the app to confirm the responsive fix compiles cleanly",
+        "title": "Build and run the image locally to verify (if Docker is available)",
         "status": "done"
       }
     ],
     "blockers": [],
     "files": [
-      "src/components/design/FloatingDockUI.jsx",
-      "src/components/design/FloatingDock.jsx"
+      "Dockerfile",
+      "nginx.conf.template",
+      ".dockerignore"
     ],
-    "next_action": "Verify on a real phone; commit when satisfied",
+    "next_action": "Commit the Docker files and point the hosting platform at the Dockerfile",
     "updated_by": "claude-code",
-    "updated_at": "2026-10-14T09:11:47.952Z"
+    "updated_at": "2026-12-14T13:27:02.529Z"
   },
   "backlog": []
 }
